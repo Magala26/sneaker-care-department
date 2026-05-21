@@ -1,4 +1,5 @@
-import relumeTailwindPreset from "@relume_io/relume-tailwind";
+import { createRequire } from "module";
+const require = createRequire(import.meta.url);
 
 /** @type {import('tailwindcss').Config} */
 export default {
@@ -12,9 +13,5 @@ export default {
     "./services-page/**/*.{js,ts,jsx,tsx}",
     "./node_modules/@relume_io/relume-ui/dist/**/*.{js,ts,jsx,tsx}",
   ],
-  presets: [relumeTailwindPreset],
-  theme: {
-    extend: {},
-  },
-  plugins: [],
+  presets: [require("@relume_io/relume-tailwind")],
 };
