@@ -5,6 +5,7 @@ import Services from '../services-page/index.jsx';
 import Gallery from '../gallery-page/index.jsx';
 import Contact from '../contact-page/index.jsx';
 import Newsletter from '../newsletter/index.jsx';
+import NotFound from '../not-found-page/index.jsx';
 
 function App() {
   return (
@@ -15,6 +16,7 @@ function App() {
         <Route path="/gallery" element={<Gallery />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/newsletter" element={<Newsletter />} />
+        <Route path="*" element={<NotFound />} />
       </Routes>
     </Router>
   );

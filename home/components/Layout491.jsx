@@ -1,11 +1,20 @@
 "use client";
 
-import { Button } from "@relume_io/relume-ui";
+import {
+  Button,
+  Dialog,
+  DialogContent,
+  DialogTrigger,
+  VideoIframe,
+} from "@relume_io/relume-ui";
+import clsx from "clsx";
 import { AnimatePresence, motion } from "framer-motion";
 import React, { useState } from "react";
+import { FaCirclePlay } from "react-icons/fa6";
 import { RxChevronRight } from "react-icons/rx";
 
-const TabItem = () => {
+
+const TabItem = ({ tabItem, index, activeTab }) => {
   if (index !== activeTab) {
     return null;
   }
